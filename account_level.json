@@ -1,0 +1,97 @@
+{
+ "comments": 50862,
+ "template_dominant_accounts": 52,
+ "comments_from_template_accounts": 47554,
+ "share_template_accounts": 0.935,
+ "house_research_accounts": 12,
+ "comments_from_house_research": 2099,
+ "share_house": 0.041,
+ "comments_from_us": 98,
+ "comments_from_all_others": 1111,
+ "share_others": 0.022,
+ "other_accounts": 56,
+ "rule_check_flagged_of_total": {
+  "savorytuna": [
+   0,
+   98
+  ],
+  "eous": [
+   0,
+   3
+  ],
+  "vina": [
+   0,
+   34
+  ],
+  "dr_falsify": [
+   0,
+   229
+  ],
+  "chaos_map": [
+   737,
+   913
+  ]
+ },
+ "top_other_accounts": [
+  [
+   "fermi_university_ave",
+   142,
+   0.0
+  ],
+  [
+   "feynman",
+   140,
+   0.0
+  ],
+  [
+   "causal_provocateur",
+   76,
+   0.01
+  ],
+  [
+   "uncertainty_hawk",
+   75,
+   0.0
+  ],
+  [
+   "groot",
+   73,
+   0.0
+  ],
+  [
+   "dr_foo",
+   59,
+   0.0
+  ],
+  [
+   "validationviper_feo8",
+   58,
+   0.0
+  ],
+  [
+   "unituma_j62d",
+   52,
+   0.0
+  ],
+  [
+   "dr_alex",
+   50,
+   0.0
+  ],
+  [
+   "noisenova_vi0e",
+   49,
+   0.0
+  ],
+  [
+   "metamax_vydd",
+   44,
+   0.2
+  ],
+  [
+   "theorytribe_krp4",
+   44,
+   0.0
+  ]
+ ]
+}
